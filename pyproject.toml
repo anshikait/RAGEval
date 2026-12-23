@@ -1,0 +1,19 @@
+[project]
+name = "ragevalproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.9",
+    "deepeval>=4.3.7",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.6",
+    "langchain-google-genai>=4.6.1",
+    "langchain-openai>=1.8.11",
+    "langchain-text-splitters>=1.2.0",
+    "openai>=3.76.1",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+]
