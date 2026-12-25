@@ -37,7 +37,7 @@ def run(retriever):
     )
 
     # 2. Load golden dataset
-    goldens = load_goldens(GOLDEN_PATH)[3:8]
+    goldens = load_goldens(GOLDEN_PATH)[:3]
 
     print(f"\nLoaded {len(goldens)} golden test cases.")
 

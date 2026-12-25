@@ -1,0 +1,282 @@
+(ragevalproject) PS D:\RAGEvalProject> python -m evals.eval_retriever                             
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 673.35it/s]
+
+Loaded 3 golden test cases. [:3]
+Retrieving context: 1/3
+Retrieving context: 2/3
+Retrieving context: 3/3
+✨ You're running DeepEval's latest Contextual Recall Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+✨ You're running DeepEval's latest Contextual Precision Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ 🚀 DeepEval Evaluation Results                                                                                                                      │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_0 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_1 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_2 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Aggregate Metrics                                                                                                                                   │
+│                                                                                                                                                     │
+│  Metric                                    ┃ Average Score               ┃ Pass Rate                                                 ┃ Total        │
+│ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━ │
+│  Contextual Recall                         │ 1.00                        │ 100.00% | passed=3 | failed=0                             │ 3            │
+│  Contextual Precision                      │ 1.00                        │ 100.00% | passed=3 | failed=0                             │ 3            │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+⚠ WARNING: No prompts logged.
+» Log prompts to evaluate and optimize your prompt templates and models.
+
+================================================================================
+
+
+✓ Evaluation completed 🎉! (time taken: 67.46s | token cost: None)
+» Test Results (3 total tests):
+   » Pass Rate: 100.0% | Passed: 3 | Failed: 0
+
+ ================================================================================ 
+
+» Want to share evals with your team, or a place for your test cases to live? ❤️ 🏡
+  » Run 'deepeval view' to analyze and save testing results on Confident AI.
+
+
+
+============================================================
+retriever  (per-metric summary)
+============================================================
+  Contextual Recall          pass_rate=  100%  avg=1.00  n=3
+  Contextual Precision       pass_rate=  100%  avg=1.00  n=3
+============================================================
+
+(ragevalproject) PS D:\RAGEvalProject> python -m evals.eval_retriever   
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 1311.52it/s]
+
+Loaded 5 golden test cases. [3:8]
+Retrieving context: 1/5
+Retrieving context: 2/5
+Retrieving context: 3/5
+Retrieving context: 4/5
+Retrieving context: 5/5
+✨ You're running DeepEval's latest Contextual Recall Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+✨ You're running DeepEval's latest Contextual Precision Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+Groq strict json_schema failed (BadRequestError: Error code: 400 - {'error': {'message': "Failed to generate JSON. Please adjust your prompt. See 
+'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': '{"reason":"The score is 
+0.92 because the relevant nodes (1, 2, and 4) are ranked higher than the irrelevant nodes (3 and 5). Node 1’s reason states that multiple queries can 
+produce the same result and recommends comparing result tables, directly supporting the expected explanation. Node 2’s reason describes the evaluation 
+workflow of running both queries and checking result tables, aligning with the expected reasoning. Node 4’s reason explains how to compare two result 
+tables by checking row counts and other logic, which is directly relevant. The irrelevant nodes 3 and 5 focus on coding leaderboards and model 
+performance, respectively, and are appropriately ranked lower. This ordering yields a high contextual precision of 0.92.}}'}}). Falling back to 
+json_object mode...
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ 🚀 DeepEval Evaluation Results                                                                                                                      │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                     │
+│  ❌ test_case_0                                                                                                                                     │
+│  ├──   Input:              why can't we test llm apps the same way we test normal software?                                                         │
+│  │     Actual Output:      Generator not evaluated in this run.                                                                                     │
+│  │     Expected Output:    Testing an LLM application is not as straightforward as testing normal software. Traditional software testing checks     │
+│  │                         whether deterministic logic gives the expected output—the same input always produces the same fixed output. LLM          │
+│  │                         application testing is different because the behaviour is probabilistic rather than deterministic, so instead of         │
+│  │                         checking for one fixed correct output, you have to check whether the output meets a definition of 'good'. That is why    │
+│  │                         LLM evaluation needs a different, more involved approach than traditional software testing.                              │
+│  └── Metrics                                                                                                                                        │
+│       Status ┃ Metric               ┃ Score ┃ Threshold ┃ Reason                                                                                    │
+│      ━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  │
+│        PASS  │ Contextual Recall    │ 1.00  │ 0.70      │ The score is 1.00 because every sentence in the...                                        │
+│        FAIL  │ Contextual Precision │ 0.33  │ 0.70      │ The score is 0.33 because the top two nodes (rank 1 and 2) are irrelevant, citing         │
+│              │                      │       │           │ benchmark rankings and general evaluation importance without addressing testing           │
+│              │                      │       │           │ methodology, while the third irrelevant node (rank 3) repeats evaluation without          │
+│              │                      │       │           │ detail. Only nodes 4 and 5 (ranks 4 and 5) are relevant, explaining the deterministic     │
+│              │                      │       │           │ vs probabilistic difference. Since two irrelevant nodes precede the first relevant one,   │
+│              │                      │       │           │ the precision is limited, but the presence of two relevant nodes at the bottom still      │
+│              │                      │       │           │ gives a modest score.                                                                     │
+│                                                                                                                                                     │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_1 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_2 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_3 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_4 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Aggregate Metrics                                                                                                                                   │
+│                                                                                                                                                     │
+│  Metric                                    ┃ Average Score               ┃ Pass Rate                                                 ┃ Total        │
+│ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━ │
+│  Contextual Recall                         │ 1.00                        │ 100.00% | passed=5 | failed=0                             │ 5            │
+│  Contextual Precision                      │ 0.85                        │ 80.00% | passed=4 | failed=1                              │ 5            │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+⚠ WARNING: No prompts logged.
+» Log prompts to evaluate and optimize your prompt templates and models.
+
+================================================================================
+
+
+✓ Evaluation completed 🎉! (time taken: 173.68s | token cost: None)
+» Test Results (5 total tests):
+   » Pass Rate: 80.0% | Passed: 4 | Failed: 1
+
+ ================================================================================ 
+
+» Want to share evals with your team, or a place for your test cases to live? ❤️ 🏡
+  » Run 'deepeval view' to analyze and save testing results on Confident AI.
+
+
+
+============================================================
+retriever  (per-metric summary)
+============================================================
+  Contextual Recall          pass_rate=  100%  avg=1.00  n=5
+  Contextual Precision       pass_rate=   80%  avg=0.85  n=5
+============================================================
+(ragevalproject) PS D:\RAGEvalProject> python -m evals.eval_retriever
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 1260.84it/s]
+
+Loaded 5 golden test cases. [8:13]
+Retrieving context: 1/5
+Retrieving context: 2/5
+Retrieving context: 3/5
+Retrieving context: 4/5
+Retrieving context: 5/5
+✨ You're running DeepEval's latest Contextual Recall Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+✨ You're running DeepEval's latest Contextual Precision Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+Rate limit reached. Retrying in 1s...
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ 🚀 DeepEval Evaluation Results                                                                                                                      │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_0 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_1 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_2 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_3 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_4 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Aggregate Metrics                                                                                                                                   │
+│                                                                                                                                                     │
+│  Metric                                    ┃ Average Score               ┃ Pass Rate                                                 ┃ Total        │
+│ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━ │
+│  Contextual Recall                         │ 1.00                        │ 100.00% | passed=5 | failed=0                             │ 5            │
+│  Contextual Precision                      │ 0.87                        │ 100.00% | passed=5 | failed=0                             │ 5            │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+⚠ WARNING: No prompts logged.
+» Log prompts to evaluate and optimize your prompt templates and models.
+
+================================================================================
+
+
+✓ Evaluation completed 🎉! (time taken: 145.91s | token cost: None)
+» Test Results (5 total tests):
+   » Pass Rate: 100.0% | Passed: 5 | Failed: 0
+
+ ================================================================================ 
+
+» Want to share evals with your team, or a place for your test cases to live? ❤️ 🏡
+  » Run 'deepeval view' to analyze and save testing results on Confident AI.
+
+
+
+============================================================
+retriever  (per-metric summary)
+============================================================
+  Contextual Recall          pass_rate=  100%  avg=1.00  n=5
+  Contextual Precision       pass_rate=  100%  avg=0.87  n=5
+============================================================
+(ragevalproject) PS D:\RAGEvalProject> python -m evals.eval_retriever
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 1227.88it/s]
+
+Loaded 2 golden test cases. [13:]
+Retrieving context: 1/2
+Retrieving context: 2/2
+✨ You're running DeepEval's latest Contextual Recall Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+✨ You're running DeepEval's latest Contextual Precision Metric! (using openai/gpt-oss-20b, strict=False, async_mode=False)...
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ 🚀 DeepEval Evaluation Results                                                                                                                      │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                                                     │
+│  ❌ test_case_0                                                                                                                                     │
+│  ├──   Input:              What is an eval suite?                                                                                                   │
+│  │     Actual Output:      Generator not evaluated in this run.                                                                                     │
+│  │     Expected Output:    An eval suite is the combined set of all the evaluation tests written across the component, pipeline, and application    │
+│  │                         levels. Instead of running a single test, you run the whole suite together to check the application from every angle     │
+│  │                         before deciding whether to deploy.                                                                                       │
+│  └── Metrics                                                                                                                                        │
+│       Status ┃ Metric               ┃ Score ┃ Threshold ┃ Reason                                                                                    │
+│      ━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  │
+│        PASS  │ Contextual Recall    │ 1.00  │ 0.70      │ The score is 1.00 because every sentence in the...                                        │
+│        FAIL  │ Contextual Precision │ 0.00  │ 0.70      │ The score is 0.00 because none of the top-ranked nodes provide a definition of an eval    │
+│              │                      │       │           │ suite, so all relevant information is missing and the irrelevant nodes are ranked         │
+│              │                      │       │           │ higher than any relevant ones.                                                            │
+│                                                                                                                                                     │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✅ test_case_1 (Passed 2 metrics)                                                                                                                   │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Aggregate Metrics                                                                                                                                   │
+│                                                                                                                                                     │
+│  Metric                                    ┃ Average Score               ┃ Pass Rate                                                 ┃ Total        │
+│ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━ │
+│  Contextual Recall                         │ 1.00                        │ 100.00% | passed=2 | failed=0                             │ 2            │
+│  Contextual Precision                      │ 0.38                        │ 50.00% | passed=1 | failed=1                              │ 2            │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+⚠ WARNING: No prompts logged.
+» Log prompts to evaluate and optimize your prompt templates and models.
+
+================================================================================
+
+
+✓ Evaluation completed 🎉! (time taken: 19.25s | token cost: None)
+» Test Results (2 total tests):
+   » Pass Rate: 50.0% | Passed: 1 | Failed: 1
+
+ ================================================================================ 
+
+» Want to share evals with your team, or a place for your test cases to live? ❤️ 🏡
+  » Run 'deepeval view' to analyze and save testing results on Confident AI.
+
+
+
+============================================================
+retriever  (per-metric summary)
+============================================================
+  Contextual Recall          pass_rate=  100%  avg=1.00  n=2
+  Contextual Precision       pass_rate=   50%  avg=0.38  n=2
+============================================================
+(ragevalproject) PS D:\RAGEvalProject>                                                            
+
